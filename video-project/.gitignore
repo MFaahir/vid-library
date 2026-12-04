@@ -1,0 +1,9 @@
+node_modules/
+frames/
+render/grain/
+audio/vo-s1-fit.wav
+audio/vo-track.wav
+audio/drone.wav
+audio/pad.wav
+audio/sfx.wav
+audio/mix.wav
