@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VideoBrief",
+  "type": "object",
+  "required": [
+    "topic",
+    "explanation",
+    "platforms",
+    "aspectRatio",
+    "resolution",
+    "durationSeconds",
+    "language",
+    "visualStyle"
+  ],
+  "properties": {
+    "topic": {
+      "type": "string",
+      "minLength": 2
+    },
+    "explanation": {
+      "type": "string",
+      "minLength": 2
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "youtube_shorts",
+          "instagram_reels",
+          "tiktok",
+          "other"
+        ]
+      },
+      "minItems": 1
+    },
+    "aspectRatio": {
+      "type": "string",
+      "examples": [
+        "9:16",
+        "16:9",
+        "1:1"
+      ]
+    },
+    "resolution": {
+      "type": "string",
+      "examples": [
+        "1080x1920",
+        "1920x1080"
+      ]
+    },
+    "durationSeconds": {
+      "type": "integer",
+      "minimum": 5,
+      "maximum": 180
+    },
+    "fps": {
+      "type": "integer",
+      "enum": [
+        24,
+        25,
+        30,
+        50,
+        60
+      ],
+      "default": 30
+    },
+    "language": {
+      "type": "string"
+    },
+    "voiceover": {
+      "type": "boolean"
+    },
+    "voiceStyle": {
+      "type": "string"
+    },
+    "captions": {
+      "type": "boolean"
+    },
+    "music": {
+      "type": "boolean"
+    },
+    "soundEffects": {
+      "type": "boolean"
+    },
+    "tone": {
+      "type": "string"
+    },
+    "visualStyle": {
+      "type": "string"
+    },
+    "brandIntegration": {
+      "enum": [
+        "none",
+        "subtle",
+        "feature_demo"
+      ]
+    },
+    "cta": {
+      "type": "string"
+    },
+    "userAssets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
